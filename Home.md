@@ -1,0 +1,2 @@
+Welcome to the assignment-1-Project-Development wiki!
+Why would the capstones client prefer private instead of public , and in my opinion it is because Private repositories provide as a secure storage location for your code. For instance, applications that you now consider to be private and that you don't wish to share. In essence, it's merely a location to save a backup of your secret code in a distant repository.
